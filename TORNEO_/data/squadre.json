@@ -1,0 +1,76 @@
+[
+  {
+    "id": 1,
+    "nome": "Squadra 1",
+    "girone": "A",
+    "giocatori": ["Giocatore 1", "Giocatore 2", "Giocatore 3", "Giocatore 4", "Giocatore 5"]
+  },
+  {
+    "id": 2,
+    "nome": "Squadra 2",
+    "girone": "A",
+    "giocatori": ["Giocatore 1", "Giocatore 2", "Giocatore 3", "Giocatore 4", "Giocatore 5"]
+  },
+  {
+    "id": 3,
+    "nome": "Squadra 3",
+    "girone": "A",
+    "giocatori": ["Giocatore 1", "Giocatore 2", "Giocatore 3", "Giocatore 4", "Giocatore 5"]
+  },
+  {
+    "id": 4,
+    "nome": "Squadra 4",
+    "girone": "A",
+    "giocatori": ["Giocatore 1", "Giocatore 2", "Giocatore 3", "Giocatore 4", "Giocatore 5"]
+  },
+
+  {
+    "id": 5,
+    "nome": "Squadra 5",
+    "girone": "B",
+    "giocatori": ["Giocatore 1", "Giocatore 2", "Giocatore 3", "Giocatore 4", "Giocatore 5"]
+  },
+  {
+    "id": 6,
+    "nome": "Squadra 6",
+    "girone": "B",
+    "giocatori": ["Giocatore 1", "Giocatore 2", "Giocatore 3", "Giocatore 4", "Giocatore 5"]
+  },
+  {
+    "id": 7,
+    "nome": "Squadra 7",
+    "girone": "B",
+    "giocatori": ["Giocatore 1", "Giocatore 2", "Giocatore 3", "Giocatore 4", "Giocatore 5"]
+  },
+  {
+    "id": 8,
+    "nome": "Squadra 8",
+    "girone": "B",
+    "giocatori": ["Giocatore 1", "Giocatore 2", "Giocatore 3", "Giocatore 4", "Giocatore 5"]
+  },
+
+  {
+    "id": 9,
+    "nome": "Squadra 9",
+    "girone": "C",
+    "giocatori": ["Giocatore 1", "Giocatore 2", "Giocatore 3", "Giocatore 4", "Giocatore 5"]
+  },
+  {
+    "id": 10,
+    "nome": "Squadra 10",
+    "girone": "C",
+    "giocatori": ["Giocatore 1", "Giocatore 2", "Giocatore 3", "Giocatore 4", "Giocatore 5"]
+  },
+  {
+    "id": 11,
+    "nome": "Squadra 11",
+    "girone": "C",
+    "giocatori": ["Giocatore 1", "Giocatore 2", "Giocatore 3", "Giocatore 4", "Giocatore 5"]
+  },
+  {
+    "id": 12,
+    "nome": "Squadra 12",
+    "girone": "C",
+    "giocatori": ["Giocatore 1", "Giocatore 2", "Giocatore 3", "Giocatore 4", "Giocatore 5"]
+  }
+]

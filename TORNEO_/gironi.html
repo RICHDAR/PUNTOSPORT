@@ -1,0 +1,32 @@
+// =========================
+// GIRONI - TORNEO PUNTO SPORT
+// =========================
+
+let squadreGironi = [];
+
+async function loadGironi() {
+
+    let sLocal = localStorage.getItem("squadre");
+    if (sLocal) squadreGironi = JSON.parse(sLocal);
+    else squadreGironi = await (await fetch("data/squadre.json")).json();
+
+    mostraGironi();
+}
+
+function mostraGironi() {
+    let boxA = document.getElementById("girA");
+    let boxB = document.getElementById("girB");
+    let boxC = document.getElementById("girC");
+
+    boxA.innerHTML = "";
+    boxB.innerHTML = "";
+    boxC.innerHTML = "";
+
+    squadreGironi.forEach(s => {
+        if (s.girone === "A") boxA.innerHTML += `<li>${s.nome}</li>`;
+        if (s.girone === "B") boxB.innerHTML += `<li>${s.nome}</li>`;
+        if (s.girone === "C") boxC.innerHTML += `<li>${s.nome}</li>`;
+    });
+}
+
+loadGironi();
